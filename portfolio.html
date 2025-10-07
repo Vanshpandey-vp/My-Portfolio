@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<head>
+    <title>Portfolio</title>
+</head>
+<style>
+    body{
+        background-color: rgb(4, 4, 40);
+        color: white;
+        font-family: serif,sans-serif;
+    }
+    nav{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 70px;
+        background-color: rgb(27, 27, 54);
+    }
+    nav a{
+        justify-content: center;
+        color: white;
+        margin: 10px;
+    }
+    nav a:hover{
+        color: rgb(151, 151, 159);
+    }
+    .firstSection{
+        display: flex;
+        justify-content: space-around;
+        margin: 53px 0;
+
+    }
+    .firstSection> div{
+        width: 30%;
+    }
+    .Home{
+        
+        font-size: 2rem;
+        margin: 30px 0;
+    }
+
+    .rightSection img{
+        width: 85%;
+        margin: 20px 0;
+        border-radius: 150px;
+    }
+    .purple{
+        color:rgb(139, 84, 191);
+    }
+    #About p {
+    max-width: 600px; 
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.8;      
+    text-align: justify;    
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+     #About h2 {
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+     }
+
+     #Skills h2{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 80px;
+        font-size: 2rem;
+
+     }
+     .skills-box {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(27, 27, 54);
+    padding: 50px;
+    border-radius: 10px;
+    margin: 40px auto;
+    width: 80%;
+    color: white;
+
+}
+
+.skills-box > div {
+    width: 45%;
+}
+
+.skills-box h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.skills-box ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.skills-box li {
+    text-align: center;
+    margin: 8px 0;
+}
+
+#Projects {
+    background-color: rgb(27, 27, 54);
+    padding: 40px 20px;
+    margin: 40px auto;
+    border-radius: 10px;
+    width: 80%;
+    color: white;
+    box-shadow: 0 0 15px rgba(139, 84, 191, 0.5);
+}
+
+#Projects h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: rgb(139, 84, 191);
+}
+
+.projects-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: rgb(4, 4, 40);
+    border-radius: 10px;
+    padding: 20px;
+    width: 30%;
+    box-shadow: 0 0 10px rgba(139, 84, 191, 0.7);
+    text-align: center;
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+    color: rgb(139, 84, 191);
+}
+
+.project-card p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.project-link {
+    color: white;
+    text-decoration: none;
+    border: 2px solid rgb(139, 84, 191);
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.project-link:hover {
+    background-color: rgb(139, 84, 191);
+    color: black;
+}
+
+
+#Contact {
+    background-color: rgb(27, 27, 54);
+    padding: 40px 20px;
+    margin: 40px auto 80px;
+    border-radius: 10px;
+    width: 80%;
+    color: white;
+    box-shadow: 0 0 15px rgba(139, 84, 191, 0.5);
+}
+
+#Contact h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: rgb(139, 84, 191);
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid rgb(139, 84, 191);
+    background-color: rgb(10, 10, 70);
+}
+
+.contact-form button {
+    background-color: rgb(139, 84, 191);
+    color: black;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: rgb(100, 60, 140);
+}
+</style>
+<body>
+    <header>
+            <nav>
+                <div class="left">Vansh pandey</div>
+                <div class="right">
+                    <a href="#Home">Home</a>
+                    <a href="#About">About</a>
+                    <a href="#Skills">Skills</a>
+                    <a href="#Projects">Projects</a>
+                    <a href="#Contact">Contact</a>
+                </div>
+            </nav>
+            <main>
+              <section class="firstSection">
+                    <div class="Home">
+                        <h2>Welcome to my portfolio</h2>
+                         My name is <span class="purple">Vansh pandey</span>
+                    </div>
+                    <div class="rightSection">
+                        <img src="image.jpg.jpg"/>
+                    </div>
+               </section>
+            </main>
+
+            <section id="About">
+                <h2>About us</h2>
+                <div id="P">
+                <p>Hello! I'm Vansh Pandey,a B.tech student in computer science
+                 a passionate web developer with a keen eye for design and a love for creating seamless user 
+                 experiences. I specialize in building responsive and dynamic websites using modern technologies
+                  like HTML, CSS, and JavaScript. With a strong foundation in both front-end and back-end development,
+                   I enjoy turning ideas into functional, beautiful digital solutions. When I'm not coding,
+                 I love exploring new tech trends and continuously improving my skills to deliver the best results for my projects. </p>
+                </div>
+            </section>
+
+            <section id="Skills">
+    <h2>Skills</h2>
+    <div class="skills-box">
+        <div class="frontend">
+            <h3>Frontend</h3>
+            <ul>
+                <li>HTML/CSS</li>
+                <li>Javascript</li>
+                <li>Reactjs</li>
+            </ul>
+        </div>
+        <div class="backend">
+            <h3>Backend</h3>
+            <ul>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+            </ul>
+        </div>
+    </div>
+</section>
+<section id="Projects">
+    <h2>Projects</h2>
+    <div class="projects-container">
+        <div class="project-card">
+            <h3>Project One</h3>
+            <p>Student Project management</p>
+            <a href="https://github.com/Vanshpandey-vp/Student-project-managanent.git" target="_blank" class="project-link">View Project</a>
+        </div>
+        <div class="project-card">
+            <h3>Project Two</h3>
+            <p>File sharing</p>
+            <a href="https://github.com/Vanshpandey-vp/File-sharing.git" target="_blank" class="project-link">View Project</a>
+        </div>
+        <div class="project-card">
+            <h3>Project Three</h3>
+            <p>Portfolio</p>
+            <a href="#" target="_blank" class="project-link">View Project</a>
+        </div>
+    </div>
+</section>
+
+<section id="Contact">
+    <h2>Contact</h2>
+    <form class="contact-form" action="mailto:vanshpandey042.email@gmail.com" method="post" enctype="text/plain">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Your Name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="Your Email">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Your Message"></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+
+    </header>    
+</body>
+</html>
